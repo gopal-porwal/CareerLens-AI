@@ -1,0 +1,37 @@
+{
+  "react": [
+    {
+      "title": "React - The Complete Guide",
+      "platform": "Udemy",
+      "link": "https://www.udemy.com/course/react-the-complete-guide/"
+    }
+  ],
+  "javascript": [
+    {
+      "title": "JavaScript Basics",
+      "platform": "Coursera",
+      "link": "https://www.coursera.org/learn/javascript"
+    }
+  ],
+  "node.js": [
+    {
+      "title": "Node.js Bootcamp",
+      "platform": "Udemy",
+      "link": "https://www.udemy.com/course/nodejs-bootcamp/"
+    }
+  ],
+  "mongodb": [
+    {
+      "title": "MongoDB for Developers",
+      "platform": "MongoDB University",
+      "link": "https://learn.mongodb.com/"
+    }
+  ],
+  "python": [
+    {
+      "title": "Python for Everybody",
+      "platform": "Coursera",
+      "link": "https://www.coursera.org/specializations/python"
+    }
+  ]
+}

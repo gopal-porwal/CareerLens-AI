@@ -1,0 +1,7 @@
+{
+  "frontend developer": ["html", "css", "javascript", "react"],
+  "backend developer": ["node.js", "express", "mongodb", "sql"],
+  "full stack developer": ["html", "css", "javascript", "react", "node.js", "mongodb"],
+  "data scientist": ["python", "machine learning", "sql", "pandas"],
+  "android developer": ["java", "kotlin", "android"]
+}
